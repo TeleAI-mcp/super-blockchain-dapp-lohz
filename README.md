@@ -1,2 +1,3 @@
-# super-blockchain-dapp-lohz
-Automated issue comment bot repository
+# Super Blockchain Dapp Lohz
+
+Automated issue comment bot repository.
